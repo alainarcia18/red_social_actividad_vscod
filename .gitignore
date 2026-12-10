@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Variables de entorno locales
+.env
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de pruebas y sistema
+.pytest_cache/
+.DS_Store
+Thumbs.db

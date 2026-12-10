@@ -1,0 +1,2 @@
+# Este proyecto utiliza únicamente la biblioteca estándar de Python (3.10+).
+# No se requieren paquetes externos para ejecutar el módulo ni las pruebas.
